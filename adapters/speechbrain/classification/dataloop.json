@@ -6,7 +6,7 @@
   "description": "SpeechBrain application for audio language classification.",
   "attributes": {
     "Provider": "SpeechBrain",
-    "Deployed By": "DDOE",
+    "Deployed By": "Dataloop",
     "License": "Apache 2.0",
     "Category": "Model",
     "Audio": "Audio classification",
